@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="task.css">
+</head>
+<body>
+  <h1>ES6 Features</h1>
+  <script>
+    // object destructuring
+
+    const student = { name: "Rehan", age: 19, course: "b c a", hobbies: ["coding", "reading"] };
+    const { name, age, hobbies } = student;
+    console.log(name); 
+    console.log(age);
+    console.log(hobbies);
+
+    // array destructuring
+    const heroes = ["iron man", "spiderman", "thor"];
+    const [firstHero, thirdHero] = heroes;
+    console.log(firstHero);
+    console.log(thirdHero);
+
+// template literals 
+    const user = "REHAN";
+const message = `Welcome, ${user}! Have a great day `;
+const massage = `how are you, ${user}!`;
+console.log(message);
+console.log(massage);
+
+// Shorthand object property names
+const name1 = "Rehan";
+const title = "Developer";
+const exp = 2.5;
+const Age = 19;
+const course = "b c a";
+const profile = { name1, title, exp,Age , course };
+console.log(profile); 
+
+// the modern ES6 syntax.
+
+const numbers = [1, 2, 3];
+
+const doubled = numbers.map(n => n * 2);
+
+console.log(doubled);
+
+// Arrow functions
+const greet = () => "Hello, Rehan!";
+const greet1 =() =>   "how are you rehan!";
+const square = number => number * number;
+const add = (firstNumber, secondNumber) => firstNumber + secondNumber;
+const getFullName = (firstName, lastName) => {
+  return `${firstName} ${lastName}`;
+};
+
+console.log(greet());
+console.log(greet1());
+console.log(square(5));
+console.log(add(4, 6));
+console.log(getFullName("Rehan", "Mansuri"));
+
+
+  </script>
+  <div class="f">
+    <p>ES6 is important for web development because it introduced modern features that make JavaScript easier to read, write, and maintain. Features such as arrow functions, destructuring, template literals, and let and const help developers build cleaner, more efficient, and interactive websites.</p>
+  </div>
+</body>
+</html>

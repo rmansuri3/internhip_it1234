@@ -1,0 +1,14 @@
+.f{
+
+border: 2px solid black;
+height: 100px;
+width: 600px;
+font-family: Arial, Helvetica, sans-serif;
+font-weight: bold;
+text-decoration: underline;
+
+}
+h1{
+    text-align: center;
+    color: rgb(110, 110, 230);
+}
