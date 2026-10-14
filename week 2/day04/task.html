@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="theme-color" content="#f5f3ed">
+	<title>People Directory</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="task.css">
+</head>
+<body>
+	<main class="directory">
+		<header class="topbar">
+			<a class="wordmark" href="#top" aria-label="People Directory home">
+				<span class="wordmark-icon" aria-hidden="true">P</span>
+				<span>people<span class="wordmark-light">/directory</span></span>
+			</a>
+			<span class="topbar-note"><span class="live-dot" aria-hidden="true"></span> RANDOM USER INDEX</span>
+		</header>
+
+		<section class="intro" id="top" aria-labelledby="page-title">
+			<div>
+				<p class="eyebrow">A little human connection</p>
+				<h1 id="page-title">Meet someone <span>new.</span></h1>
+				<p class="intro-copy">A fresh collection of people, picked at random.</p>
+			</div>
+			<button class="refresh-button" id="refresh-button" type="button">
+				<svg class="refresh-icon" aria-hidden="true" viewBox="0 0 20 20" fill="none">
+					<path d="M16.4 8A6.7 6.7 0 0 0 4.1 6.1L2.8 7.4M2.8 7.4V3.9m0 3.5h3.5M3.6 12a6.7 6.7 0 0 0 12.3 1.9l1.3-1.3m0 0v3.5m0-3.5h-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+				</svg>
+				<span>Refresh users</span>
+			</button>
+		</section>
+
+		<section class="people-section" aria-labelledby="people-heading">
+			<div class="section-heading">
+				<h2 id="people-heading">The directory <span id="user-count"></span></h2>
+				<p>Five people, somewhere in the world</p>
+			</div>
+			<p class="status-message" id="status-message" role="status" aria-live="polite">Finding people...</p>
+			<div class="user-grid" id="user-grid" aria-busy="true"></div>
+		</section>
+
+		<footer class="page-footer">
+			<span>PEOPLE ARE INTERESTING.</span>
+			<span>MADE OF RANDOMNESS <span aria-hidden="true">✳</span></span>
+		</footer>
+	</main>
+	<script src="task.js" defer></script>
+</body>
+</html>
