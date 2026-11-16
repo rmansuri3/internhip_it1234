@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #172033;
+  background: #f4f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-weight: 400;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button { font: inherit; }
+
+.app-shell { min-height: 100vh; }
+.site-header {
+  background: #111b34;
+  color: #fff;
+  padding: 24px 6vw;
+  box-shadow: 0 8px 30px rgba(17, 27, 52, .14);
+}
+.header-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.brand-mark {
+  width: 46px; height: 46px; border-radius: 14px;
+  display: grid; place-items: center;
+  background: #8b7cff; color: #111b34;
+  font: 800 24px "Manrope", sans-serif;
+}
+.header-inner h1 { margin: 2px 0 0; font: 800 23px "Manrope", sans-serif; }
+.eyebrow { margin: 0; font-size: 10px; font-weight: 700; letter-spacing: 1.8px; color: #9ba9c7; }
+.day-tag {
+  margin-left: auto; padding: 9px 12px; border: 1px solid #35415d;
+  border-radius: 999px; color: #dbe4ff; font-size: 11px; font-weight: 700;
+  letter-spacing: .6px;
+}
+.container { max-width: 1180px; margin: 0 auto; padding: 36px 24px 54px; }
+.intro { max-width: 720px; margin: 0 0 32px; }
+.intro .eyebrow { color: #6554d9; }
+.intro h2 { font: 800 clamp(27px, 4vw, 40px) "Manrope", sans-serif; margin: 9px 0; letter-spacing: -1.2px; }
+.intro h2 span { color: #6554d9; }
+.intro > p:last-child { margin: 0; color: #68748a; line-height: 1.7; font-size: 15px; }
+.task-label { display: flex; align-items: center; gap: 11px; margin: 28px 0 14px; font-weight: 700; font-size: 15px; }
+.task-label span {
+  display: grid; place-items: center; width: 30px; height: 30px; border-radius: 9px;
+  background: #e6e2ff; color: #5947ce; font-size: 12px;
+}
+.panel {
+  background: #fff; border: 1px solid #e6eaf2; border-radius: 18px;
+  padding: 24px; box-shadow: 0 5px 20px rgba(28, 43, 78, .035);
+}
+.panel h2 { margin: 0; font: 800 21px "Manrope", sans-serif; }
+.section-heading { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 20px; }
+.muted { color: #7c879a; font-size: 13px; margin: 6px 0 0; }
+.count-badge { white-space: nowrap; background: #eeecff; color: #5947ce; border-radius: 999px; padding: 7px 11px; font-size: 12px; font-weight: 700; }
+.data-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.user-card { min-width: 0; }
+.avatar {
+  width: 40px; height: 40px; display: grid; place-items: center; border-radius: 12px;
+  background: #e8f8f2; color: #16765b; font-weight: 800; font-size: 17px;
+}
+.user-card h3 { margin: 12px 0 9px; font-size: 16px; }
+.user-card p { margin: 6px 0; color: #68748a; font-size: 13px; overflow-wrap: anywhere; }
+.user-card strong { color: #344057; }
+.posts-list { display: grid; gap: 12px; }
+.post-card { padding: 17px 18px; border: 1px solid #e7ebf2; border-radius: 13px; background: #fbfcff; }
+.post-number { color: #6554d9; font-size: 10px; font-weight: 800; letter-spacing: 1.2px; }
+.post-card h3 { margin: 7px 0; font-size: 15px; line-height: 1.5; text-transform: capitalize; }
+.post-card p { margin: 0; color: #68748a; font-size: 13px; line-height: 1.7; }
+.loading-row { display: flex; align-items: center; gap: 13px; min-height: 70px; }
+.loading-row h2 { font-size: 17px; }
+.spinner { width: 22px; height: 22px; border: 3px solid #e7e3ff; border-top-color: #6554d9; border-radius: 50%; animation: spin .8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.error-message { color: #c53030; background: #fff2f2; border-radius: 10px; padding: 12px; }
+.secondary-button { border: 0; background: #6554d9; color: #fff; padding: 10px 14px; border-radius: 9px; cursor: pointer; }
+.concepts { margin-top: 30px; }
+.concept-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 20px; }
+.concept-grid > div { border-left: 3px solid #8b7cff; padding: 2px 0 2px 13px; }
+.concept-grid strong { font-size: 13px; }
+.concept-grid p { margin: 6px 0 0; color: #68748a; font-size: 12px; line-height: 1.65; }
+.site-footer { text-align: center; padding: 22px; color: #8993a5; font-size: 12px; border-top: 1px solid #e8ebf2; }
+
+@media (max-width: 680px) {
+  .site-header { padding: 20px; }
+  .header-inner h1 { font-size: 18px; }
+  .day-tag { font-size: 9px; padding: 7px 8px; }
+  .container { padding: 28px 15px 40px; }
+  .panel { padding: 18px; }
+  .data-grid, .concept-grid { grid-template-columns: 1fr; }
+  .section-heading { align-items: flex-start; }
+}
+
+
+/* Day 3 practice components */
+.demo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.demo-number { font: 800 34px "Manrope", sans-serif; margin: 16px 0; }
+.button-row { display: flex; flex-wrap: wrap; gap: 8px; }
+button {
+  border: 0; border-radius: 9px; padding: 10px 14px; cursor: pointer;
+  background: #6554d9; color: white; font-weight: 700; font-size: 13px;
+}
+button:hover { filter: brightness(.96); }
+.panel label { display: block; margin: 13px 0 6px; color: #465168; font-size: 13px; font-weight: 700; }
+.panel input:not([type="checkbox"]) {
+  display: block; width: 100%; border: 1px solid #dce2ed; border-radius: 9px;
+  padding: 11px 12px; color: #172033; background: #fff; outline: none;
+}
+.panel input:focus { border-color: #8b7cff; box-shadow: 0 0 0 3px #eeecff; }
+.checkbox-label { display: flex !important; align-items: center; gap: 8px; font-weight: 500 !important; }
+.checkbox-label input { margin: 0; }
+.preview-box { background: #f6f7ff; border-radius: 10px; padding: 12px; margin-top: 14px; color: #56617a; font-size: 13px; overflow-wrap: anywhere; }
+.preview-box p { margin: 6px 0 0; }
+.soft-divider { border: 0; border-top: 1px solid #e8ebf2; margin: 18px 0; }
+.status-message { font-size: 13px; color: #16765b; }
+@media (max-width: 680px) { .demo-grid { grid-template-columns: 1fr; } }
