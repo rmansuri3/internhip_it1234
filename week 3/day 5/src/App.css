@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
+
+:root {
+  font-family: "DM Sans", Arial, sans-serif;
+  color: #e5eaf3;
+  background: #0b1220;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 85% 0%, rgba(37, 99, 235, .18), transparent 30rem),
+    #0b1220;
+}
+
+button, input, select { font: inherit; }
+
+.page { width: min(920px, calc(100% - 32px)); margin: 0 auto; padding: 54px 0 28px; }
+
+.hero { margin-bottom: 30px; }
+.eyebrow { color: #7da7ff; font-size: 11px; font-weight: 700; letter-spacing: 1.8px; }
+h1, h2, h3 { font-family: Manrope, sans-serif; }
+h1 { max-width: 720px; margin: 12px 0; font-size: clamp(30px, 5vw, 48px); line-height: 1.12; }
+.subtitle { max-width: 680px; color: #9ba9bd; line-height: 1.7; }
+
+.panel {
+  margin: 18px 0;
+  padding: 25px;
+  border: 1px solid #26344a;
+  border-radius: 18px;
+  background: rgba(17, 27, 44, .92);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, .16);
+}
+
+.section-heading { display: flex; align-items: center; gap: 14px; margin-bottom: 22px; }
+.section-heading h2 { margin: 0 0 4px; font-size: 20px; }
+.section-heading p, .muted { margin: 0; color: #8f9db2; font-size: 13px; }
+.number {
+  display: grid; place-items: center; flex: 0 0 42px; height: 42px;
+  border-radius: 12px; color: #9dbbff; background: #1c3156; font-weight: 700;
+}
+
+.login-form { display: grid; gap: 10px; max-width: 420px; }
+.field-label { color: #c7d2e2; font-size: 13px; font-weight: 600; }
+input, select {
+  width: 100%; max-width: 420px; padding: 12px 14px;
+  color: #edf3ff; background: #0c1728; border: 1px solid #34445d;
+  border-radius: 9px; outline: none;
+}
+input:focus, select:focus { border-color: #6797ff; box-shadow: 0 0 0 3px rgba(80, 130, 255, .15); }
+
+.primary-button, .secondary-button {
+  width: fit-content; padding: 10px 17px; border: 0; border-radius: 9px;
+  cursor: pointer; font-weight: 700; transition: transform .15s, opacity .15s;
+}
+.primary-button { color: white; background: #326be8; }
+.secondary-button { color: #c8d8ff; background: #23395e; border: 1px solid #385581; }
+.primary-button:hover, .secondary-button:hover { transform: translateY(-1px); opacity: .92; }
+
+.error { margin: 0; color: #ff9292; font-size: 13px; }
+.welcome-card, .role-card, .child-demo {
+  display: flex; align-items: center; justify-content: space-between; gap: 18px;
+  padding: 17px; border: 1px solid #2d4565; border-radius: 12px; background: #12243b;
+}
+.welcome-card h3 { margin: 3px 0 5px; font-size: 22px; }
+.welcome-card p, .role-card p, .child-demo p { margin: 0; color: #9eacc0; font-size: 13px; }
+.success-label { color: #70d6a1 !important; font-size: 10px !important; font-weight: 700; letter-spacing: 1.3px; }
+
+.demo-row { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.result { color: #a9b7cb; }
+.result strong { color: #fff; }
+.notice { margin: 14px 0 0; padding: 12px 14px; color: #a9c5ff; background: #14294a; border-radius: 9px; }
+.role-card { display: block; margin-top: 15px; }
+.role-card strong { display: block; margin-bottom: 5px; }
+.admin-card { border-color: #8a6b32; background: #302719; }
+.muted { margin-top: 12px; }
+.external-style { width: fit-content; padding: 10px 12px; color: #86efac; background: #123225; border-radius: 9px; font-size: 18px; }
+.dynamic-box { display: grid; place-items: center; width: 100%; min-height: 90px; margin-top: 15px; border-radius: 12px; font-weight: 700; transition: background .2s, color .2s; }
+.active-box { color: #07351d; background: lightgreen; }
+.inactive-box { color: #521919; background: lightcoral; }
+.child-demo { justify-content: flex-start; }
+.footer { padding: 18px 0; color: #718198; text-align: center; font-size: 12px; }
+
+@media (max-width: 560px) {
+  .page { padding-top: 32px; }
+  .panel { padding: 18px; }
+  .welcome-card { align-items: flex-start; flex-direction: column; }
+}
