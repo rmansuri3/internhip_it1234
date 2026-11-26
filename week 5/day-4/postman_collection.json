@@ -1,0 +1,70 @@
+{
+  "info": {
+    "name": "Week 5 Day 4 - Users REST API & Middleware",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET All Users (/users)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/users"
+      }
+    },
+    {
+      "name": "GET Single User (/users/:id)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/users/1"
+      }
+    },
+    {
+      "name": "POST Create User (/users)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Rahul\",\n  \"age\": 21\n}"
+        },
+        "url": "http://localhost:3000/users"
+      }
+    },
+    {
+      "name": "PUT Update User (/users/:id)",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Aman Sharma\",\n  \"age\": 23\n}"
+        },
+        "url": "http://localhost:3000/users/1"
+      }
+    },
+    {
+      "name": "DELETE User (/users/:id)",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:3000/users/2"
+      }
+    },
+    {
+      "name": "GET Trigger Error Handler (/error-test)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/error-test"
+      }
+    }
+  ]
+}

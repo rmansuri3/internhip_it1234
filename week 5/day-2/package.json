@@ -1,0 +1,17 @@
+{
+  "name": "week-5-day-2-npm-modular-programming",
+  "version": "1.0.0",
+  "description": "Week 5 Day 2 - npm & Modular Programming Hands-on Tasks",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "lodash-demo": "node lodash-example.js"
+  },
+  "dependencies": {
+    "lodash": "^4.17.21"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}

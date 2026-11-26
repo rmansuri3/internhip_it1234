@@ -1,0 +1,70 @@
+{
+  "info": {
+    "name": "Week 5 Day 6-7 - Product Management API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET All Products (/api/products)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/api/products"
+      }
+    },
+    {
+      "name": "GET Search Products (/api/products/search?name=lap)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/api/products/search?name=lap"
+      }
+    },
+    {
+      "name": "GET Product by ID (/api/products/:id)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/api/products/1"
+      }
+    },
+    {
+      "name": "POST Add Product (/api/products)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Keyboard\",\n  \"price\": 700\n}"
+        },
+        "url": "http://localhost:5000/api/products"
+      }
+    },
+    {
+      "name": "PUT Update Product (/api/products/:id)",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"price\": 650\n}"
+        },
+        "url": "http://localhost:5000/api/products/2"
+      }
+    },
+    {
+      "name": "DELETE Product (/api/products/:id)",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:5000/api/products/1"
+      }
+    }
+  ]
+}

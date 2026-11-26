@@ -1,0 +1,29 @@
+{
+  "stats": [
+    { "title": "Total Users", "value": "1,250", "change": "+12.5%", "positive": true },
+    { "title": "Orders Today", "value": "78", "change": "+8.2%", "positive": true },
+    { "title": "Revenue", "value": "$8,900", "change": "+18.4%", "positive": true },
+    { "title": "Pending Reports", "value": "14", "change": "-3.1%", "positive": false }
+  ],
+  "monthlyRevenue": [
+    { "month": "Jan", "amount": 4200, "height": "h-20" },
+    { "month": "Feb", "amount": 5800, "height": "h-28" },
+    { "month": "Mar", "amount": 5100, "height": "h-24" },
+    { "month": "Apr", "amount": 7400, "height": "h-36" },
+    { "month": "May", "amount": 6600, "height": "h-32" },
+    { "month": "Jun", "amount": 8900, "height": "h-44" }
+  ],
+  "users": [
+    { "id": 1, "name": "Aarav Sharma", "email": "aarav@example.com", "role": "Admin", "status": "Active" },
+    { "id": 2, "name": "Priya Patel", "email": "priya@example.com", "role": "Editor", "status": "Active" },
+    { "id": 3, "name": "Rohan Verma", "email": "rohan@example.com", "role": "Viewer", "status": "Inactive" },
+    { "id": 4, "name": "Sneha Nair", "email": "sneha@example.com", "role": "Editor", "status": "Active" },
+    { "id": 5, "name": "Vikram Singh", "email": "vikram@example.com", "role": "Viewer", "status": "Active" }
+  ],
+  "reports": [
+    { "id": "RPT-101", "title": "Monthly Sales Summary", "date": "Nov 2026", "status": "Completed" },
+    { "id": "RPT-102", "title": "User Retention Audit", "date": "Nov 2026", "status": "Completed" },
+    { "id": "RPT-103", "title": "Q4 Revenue Forecast", "date": "Nov 2026", "status": "Pending" },
+    { "id": "RPT-104", "title": "System Performance Log", "date": "Oct 2026", "status": "Completed" }
+  ]
+}

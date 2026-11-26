@@ -1,0 +1,53 @@
+{
+  "info": {
+    "name": "Week 5 Day 5 - Advanced Routing & Scalable API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET All Users (/api/users)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:4000/api/users"
+      }
+    },
+    {
+      "name": "GET User by ID (/api/users/:id)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:4000/api/users/1"
+      }
+    },
+    {
+      "name": "POST Create User (/api/users)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Rohan\",\n  \"age\": 24\n}"
+        },
+        "url": "http://localhost:4000/api/users"
+      }
+    },
+    {
+      "name": "GET Dynamic Section (/api/users/:id/:section)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:4000/api/users/5/profile"
+      }
+    },
+    {
+      "name": "GET User Order Details (/api/users/:userId/orders/:orderId?status=pending)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:4000/api/users/10/orders/5?status=pending"
+      }
+    }
+  ]
+}

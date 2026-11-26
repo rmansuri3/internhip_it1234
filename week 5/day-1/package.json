@@ -1,0 +1,12 @@
+{
+  "name": "week-5-day-1-nodejs-intro",
+  "version": "1.0.0",
+  "description": "Week 5 Day 1 - Introduction to Node.js Hands-on Tasks",
+  "main": "hello.js",
+  "scripts": {
+    "task1": "node hello.js",
+    "task2": "node file-operations.js",
+    "task3": "node system-info.js",
+    "modules": "node app.js"
+  }
+}

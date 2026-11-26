@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Nikita",
+    "age": 20,
+    "course": "Full Stack"
+  },
+  {
+    "name": "Rahul",
+    "age": 22,
+    "course": "Node.js"
+  },
+  {
+    "name": "Sara",
+    "age": 21,
+    "course": "MERN Stack"
+  },
+  {
+    "name": "Ajay",
+    "age": 23,
+    "course": "Full Stack"
+  }
+]

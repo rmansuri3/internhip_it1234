@@ -1,0 +1,13 @@
+{
+  "name": "week-6-day-1-mongodb-crud",
+  "version": "1.0.0",
+  "description": "Week 6 Day 1 - Introduction to Databases & MongoDB Hands-on Tasks",
+  "main": "run-crud-node.js",
+  "scripts": {
+    "start": "node run-crud-node.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "mongodb": "^6.13.0"
+  }
+}

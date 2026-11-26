@@ -1,0 +1,60 @@
+{
+  "info": {
+    "name": "Week 5 Day 3 - Express.js API Tests",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET Root (/)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/"
+      }
+    },
+    {
+      "name": "GET About (/about)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/about"
+      }
+    },
+    {
+      "name": "POST Contact (/contact)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Ananya\",\n  \"message\": \"Hello from Postman!\"\n}"
+        },
+        "url": "http://localhost:5000/contact"
+      }
+    },
+    {
+      "name": "GET User JSON (/api/user)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/api/user"
+      }
+    },
+    {
+      "name": "GET User by ID (/users/:id)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/users/10"
+      }
+    },
+    {
+      "name": "GET Search Query (/search?key=value)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/search?name=John&age=22"
+      }
+    }
+  ]
+}
